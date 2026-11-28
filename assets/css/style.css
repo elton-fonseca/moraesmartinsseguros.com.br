@@ -134,7 +134,7 @@ section{scroll-margin-top:calc(var(--header-h) + 24px)}
 .machines-band{background:#17191D;border-block:1px solid #26292f;padding-block:26px;overflow:hidden}
 .machines-band .strip{
   height:64px;width:280%;max-width:none;
-  background:url('https://moraesmartinsseguros.com.br/wp-content/uploads/2016/02/seguro-equipamentos-linha-amarela-2.jpg') repeat-x left center/contain;
+  background:url('../../img/seguro-equipamentos-linha-amarela-2.jpg') repeat-x left center/contain;
   animation:slide 38s linear infinite;
   opacity:.95;
 }
@@ -186,7 +186,7 @@ section{scroll-margin-top:calc(var(--header-h) + 24px)}
   padding:7px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.18);
 }
 .mod-media.stripped{
-  background:#1B1E23 url('https://moraesmartinsseguros.com.br/wp-content/uploads/2016/02/seguro-equipamentos-linha-amarela-2.jpg') repeat-x center/auto 74%;
+  background:#1B1E23 url('../../img/seguro-equipamentos-linha-amarela-2.jpg') repeat-x center/auto 74%;
 }
 .mod-media.abstract{
   background:
